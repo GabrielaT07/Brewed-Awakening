@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewed Awakening ☕</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+            background-color: #ffe6ef; /* light pink background */
+            color: #4a2c2a; /* warm brown text for contrast */
+        }
+
+        header {
+            text-align: center;
+            background-color: #ffb6c1; /* soft pink */
+            padding: 25px;
+        }
+
+        #header-img {
+            width: 120px;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #ff94b3;
+        }
+
+        nav {
+            background-color: #ff8fab; /* darker pink */
+            padding: 12px 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            margin: 0 20px;
+        }
+
+        nav a:hover {
+            color: #ffe6ef;
+            text-decoration: underline;
+        }
+
+        main {
+            width: 80%;
+            margin: 0 auto;
+            padding: 30px 0;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h1, h2 {
+            color: #b3005e;
+        }
+
+        h2 {
+            border-bottom: 3px solid #ff8fab;
+            padding-bottom: 5px;
+        }
+
+        article {
+            background-color: #ffd1dc; /* lighter pink for cards */
+            border-radius: 15px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 10px rgba(255, 105, 180, 0.2);
+        }
+
+        article img {
+            width: 150px;
+            border-radius: 12px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        p em {
+            color: #b3005e;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            margin-top: 5px;
+            padding: 8px;
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #ff9eb3;
+        }
+
+        input[type="submit"] {
+            background-color: #ff4f7b; /* bright pink */
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            padding: 10px;
+            margin-top: 15px;
+            border-radius: 10px;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #e03a6f;
+        }
+
+        fieldset {
+            border: 2px solid #ff9eb3;
+            border-radius: 10px;
+            padding: 10px;
+            margin-top: 15px;
+            background-color: #ffe6ef;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #b3005e;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #ffb6c1;
+            padding: 15px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img id="header-img" src="https://cdn.pixabay.com/photo/2016/03/05/22/10/coffee-1239225_1280.jpg" alt="Brewed Awakening logo">
+        <h1>Brewed Awakening ☕</h1>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#order-form">Place Your Order</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Menu Section -->
+        <section id="menu">
+            <h2>Menu</h2>
+
+            <article>
+                <img src="https://cdn.pixabay.com/photo/2015/04/08/13/13/coffee-712661_1280.jpg" alt="Latte Love">
+                <h3>Latte Love</h3>
+                <p>A creamy latte topped with heart-shaped foam art and a hint of vanilla. <em>$4.50</em></p>
+            </article>
+
+            <article>
+                <img src="https://cdn.pixabay.com/photo/2017/01/06/19/15/pancakes-1952994_1280.jpg" alt="Pretty in Pink Pancakes">
+                <h3>Pretty in Pink Pancakes</h3>
+                <p>Fluffy strawberry pancakes stacked high with whipped cream and syrup drizzle. <em>$6.25</em></p>
+            </article>
+
+            <article>
+                <img src="https://cdn.pixabay.com/photo/2017/05/07/08/56/salad-2293539_1280.jpg" alt="Rosy Berry Bowl">
+                <h3>Rosy Berry Bowl</h3>
+                <p>A mix of strawberries, raspberries, granola, and yogurt — sweet and refreshing! <em>$7.00</em></p>
+            </article>
+        </section>
+
+        <!-- Order Form Section -->
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form>
+                <label for="latte">Latte Love (Qty):</label>
+                <input type="number" id="latte" name="latte" min="0" value="0">
+
+                <label for="pancakes">Pretty in Pink Pancakes (Qty):</label>
+                <input type="number" id="pancakes" name="pancakes" min="0" value="0">
+
+                <label for="bowl">Rosy Berry Bowl (Qty):</label>
+                <input type="number" id="bowl" name="bowl" min="0" value="0">
+
+                <fieldset>
+                    <legend>Sides & Add-ons:</legend>
+                    <label><input type="checkbox" name="side" value="toast"> Sweetheart Toast (+$1)</label>
+                    <label><input type="checkbox" name="side" value="muffin"> Raspberry Muffin (+$2)</label>
+                    <label><input type="checkbox" name="side" value="espresso"> Extra Espresso Shot (+$1.50)</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Drink Size:</legend>
+                    <label><input type="radio" name="size" value="small"> Small</label>
+                    <label><input type="radio" name="size" value="medium"> Medium</label>
+                    <label><input type="radio" name="size" value="large"> Large</label>
+                </fieldset>
+
+                <label for="special">Special Requests:</label>
+                <textarea id="special" name="special" rows="4" placeholder="Any allergies, preferences, or special touches?"></textarea>
+
+                <input type="submit" value="Go To Checkout">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with love (and caffeine) by <strong>starlightCoder</strong> 💖</p>
+    </footer>
+</body>
+</html>
